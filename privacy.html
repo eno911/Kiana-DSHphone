@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DSHphone 隐私政策</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 760px; margin: 0 auto; padding: 24px 20px 64px;
+         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+         line-height: 1.75; font-size: 15px; }
+  h1 { font-size: 24px; margin-bottom: 4px; }
+  h2 { font-size: 17px; margin-top: 32px; border-bottom: 1px solid #8884; padding-bottom: 6px; }
+  .meta { color: #888; font-size: 13px; margin-bottom: 28px; }
+  p, li { margin: 8px 0; }
+  code { background: #8882; padding: 1px 5px; border-radius: 3px; font-size: 13px; }
+  a { color: #4a7fd0; }
+  .hl { border-left: 3px solid #4a7fd0; padding-left: 12px; margin: 16px 0; color: #666; }
+</style>
+</head>
+<body>
+
+<h1>DSHphone 隐私政策</h1>
+<p class="meta">生效日期：2026 年 12 月 21 日 · 版本：1.0</p>
+
+<p class="hl"><strong>一句话总结：</strong>DSHphone 没有账号、没有服务器、没有埋点、没有广告 SDK。你填写的连接信息只保存在你自己手机本地，会话数据只从你自己配置的电脑读取。开发者无法访问你的任何数据。</p>
+
+<h2>一、我们收集哪些信息</h2>
+<p>DSHphone 不向开发者或任何第三方服务器上传个人信息。应用在你的手机上本地保存以下数据，仅用于完成连接与界面显示：</p>
+<ul>
+  <li><strong>连接配置</strong>：你手动填写或扫码填入的电脑局域网地址、内网穿透地址、端口、设备钥匙，保存在手机本地偏好设置中。</li>
+  <li><strong>界面偏好</strong>：主题模式（浅色/深色）、背景图片、模糊强度、工作区展开状态等，保存在手机本地。</li>
+  <li><strong>背景图片</strong>：你从相册选择的图片，保存在应用私有目录，不上传。</li>
+  <li><strong>扫码内容</strong>：扫码仅用于解析连接信息，二维码图像不会被保存或上传。</li>
+</ul>
+<p>应用<strong>不</strong>申请通讯录、短信、通话记录、精确位置、麦克风等与功能无关的敏感权限。</p>
+
+<h2>二、信息如何使用</h2>
+<ul>
+  <li>连接配置用于向<strong>你自己指定的电脑</strong>发起本地 HTTP 请求，读取会话列表、历史消息，以及发送你在应用里输入的消息。</li>
+  <li>设备钥匙是你自己在电脑端生成的鉴权凭据，仅用于证明手机端有权访问你自己的电脑，不会发送给任何第三方。</li>
+  <li>界面偏好与背景图片仅用于本机显示。</li>
+</ul>
+
+<h2>三、信息共享与披露</h2>
+<p>我们不与任何第三方共享、出售或出租你的任何信息。应用不包含广告 SDK、统计分析 SDK 或崩溃上报服务。你的会话内容不会经过开发者的服务器。</p>
+<p>你通过应用发送的消息由你自己的电脑上的 DeepSeek Harness 处理，其数据处理行为受你本地环境与相关服务条款约束，与 DSHphone 本身无关。</p>
+
+<h2>四、数据安全</h2>
+<ul>
+  <li>所有连接信息仅存于本机应用沙箱内，其他应用无法读取。</li>
+  <li>配对二维码由你自己的电脑本地生成，包含临时连接信息；建议不要向他人泄露二维码或设备钥匙。</li>
+  <li>设备钥匙可在电脑端插件设置中重新生成，旧钥匙随即失效。</li>
+</ul>
+
+<h2>五、你的权利</h2>
+<ul>
+  <li>你可以随时在应用设置中修改或清空电脑地址、端口与设备钥匙，清空后应用不再发起任何连接。</li>
+  <li>你可以随时删除本应用，删除时操作系统会一并清除应用沙箱内的全部本地数据。</li>
+  <li>你可以随时在电脑端重新生成设备钥匙，使已配对的手机失效。</li>
+</ul>
+
+<h2>六、未成年人</h2>
+<p>本应用是连接个人电脑的开发辅助工具，不面向未成年人提供内容或服务，也不会有意收集未成年人信息。</p>
+
+<h2>七、政策更新</h2>
+<p>本政策可能随应用版本更新而调整。更新后的版本会发布在本页面，并注明生效日期。继续使用应用即视为接受更新后的政策。</p>
+
+<h2>八、联系我们</h2>
+<p>如有隐私相关问题，请通过项目仓库的 Issues 反馈：<br>
+<a href="https://github.com/eno911/Kiana-DSHphone/issues">https://github.com/eno911/Kiana-DSHphone/issues</a></p>
+
+</body>
+</html>

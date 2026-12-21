@@ -101,6 +101,11 @@ node test/smoke.mjs
 
 用假 ctx 启动插件，验证路由、鉴权与参数映射，不接触真实 DSH。测试钥匙在运行时临时生成、结束即删。
 
+## 隐私政策与用户协议
+
+- [隐私政策](https://eno911.github.io/Kiana-DSHphone/privacy.html)
+- [用户协议](https://eno911.github.io/Kiana-DSHphone/terms.html)
+
 ## 许可证
 
 MIT © 2026 Kiana
