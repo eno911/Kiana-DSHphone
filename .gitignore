@@ -1,0 +1,18 @@
+node_modules/
+*.log
+.DS_Store
+
+# 测试钥匙运行时生成，不入库
+.test-device-key
+kiana-dshphone-smoke-*.key
+
+# 签名与证书
+.sign/
+*.p12
+*.p7b
+*.cer
+*.jks
+*.keystore
+
+# 设备钥匙（真实运行时数据）
+device-key

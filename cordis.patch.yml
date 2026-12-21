@@ -1,0 +1,9 @@
+# 把 Kiana-DSHphone 插入当前 profile 的插件树。
+# 同一个 id 只能出现一次；插件管理器已写入的话不要重复添加。
+- insert:
+    - id: mobile
+      name: kiana-dshphone
+      config:
+        enabled: true
+        host: 0.0.0.0
+        port: 8788
