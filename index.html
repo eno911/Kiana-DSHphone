@@ -31,8 +31,24 @@
   <li><a href="terms.html">用户协议</a></li>
 </ul>
 
-<h2>关于 App 安装</h2>
-<p>鸿蒙 NEXT 无法直接安装第三方分发的 HAP。如需在手机上使用，请通过华为应用市场获取正式版本，或自行使用 DevEco Studio 编译并安装。</p>
+<h2>安装手机 App（DSHphone）</h2>
+<p><b>普通用户：打开华为应用市场，搜索「DSHphone」，点安装。</b>鸿蒙 NEXT 不支持直接安装第三方 HAP 文件，网上下载的 HAP 装不上，别费劲。</p>
+<p>应用市场暂时搜不到，说明还在审核中。可以先把电脑端插件装好等待上架；或者用 DevEco Studio 打开源码工程自行编译安装（开发者适用）。</p>
+
+<h2>从零开始（三步）</h2>
+<ol>
+  <li><b>电脑装插件</b>：DSH → 设置 → 插件 → 添加插件 → 填 <code>https://github.com/eno911/Kiana-DSHphone</code> → 安装 → 重启 DSH。详细步骤见 <a href="https://github.com/eno911/Kiana-DSHphone#readme">README</a>。</li>
+  <li><b>手机装 App</b>：华为应用市场搜索「DSHphone」安装。</li>
+  <li><b>扫码配对</b>：电脑 DSH → 设置 → Kiana-DSHphone 卡片 → 出示二维码；手机 App → 右上角三横线 → 设置 → 扫一扫 → 扫二维码 → 显示「已连接」即可看会话。</li>
+</ol>
+
+<h2>常见问题</h2>
+<ul>
+  <li><b>设置页找不到 Kiana-DSHphone 卡片？</b> 插件没装好或没重启 DSH。在电脑浏览器打开 <code>http://127.0.0.1:8788/m/pair</code> 也能拿到地址和钥匙。</li>
+  <li><b>同一 Wi-Fi 连不上？</b> 检查电脑防火墙是否放行 8788 端口；App 里「电脑地址」只填 IP，不要带 <code>http://</code> 和端口。</li>
+  <li><b>出门在外连不上？</b> 需要在电脑端配好内网穿透（如 EasyTier），把穿透地址填进 App 的「外网 / 内网穿透地址」。二维码会同时带上局域网和穿透两个地址。</li>
+  <li><b>设备钥匙是什么？</b> 等同于电脑上 DSH 的控制权。只填进自己的 App，别发给别人，也别公开含钥匙的二维码截图。</li>
+</ul>
 
 <p class="meta">MIT © 2026 Kiana</p>
 
