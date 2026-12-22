@@ -16,16 +16,37 @@
 
 需要 Node.js >= 20 和一套正在运行的 DSH 桌面版。
 
-**方式一：link 到本地源码（开发用）**
+**方式一（推荐）：DSH 插件界面一键安装**
+
+打开 DSH → 设置 → 插件 → 右上角「添加插件」，在输入框中填入本仓库地址：
+
+```
+https://github.com/eno911/Kiana-DSHphone
+```
+
+安装源保持默认的「中国大陆镜像源」即可。点击「安装」，DSH 会自动下载仓库、安装依赖（`qrcode`）并把插件加入加载列表。装完重启 DSH 桌面版。
+
+> 也可以填 `github:eno911/Kiana-DSHphone` 或 `eno911/Kiana-DSHphone`，效果相同。
+
+**方式二：命令行安装**
 
 在 DSH 的 profile 目录中执行：
 
 ```bash
 cd <你的 DSH profile 目录>
-npm install <本仓库绝对路径>
+npm install github:eno911/Kiana-DSHphone
 ```
 
-例如 Windows：
+Windows 示例：
+
+```bash
+cd %USERPROFILE%\.dsh\profiles\desktop
+npm install github:eno911/Kiana-DSHphone
+```
+
+插件默认监听 `0.0.0.0:8788`。
+
+**方式三：link 到本地源码（开发用）**
 
 ```bash
 cd %USERPROFILE%\.dsh\profiles\desktop
@@ -33,14 +54,6 @@ npm install "C:\path\to\Kiana-DSHphone"
 ```
 
 确认 `package.json` 的 `dependencies` 与 `dsh.profile.bundles` 里都有 `kiana-dshphone`。
-
-**方式二：作为普通依赖安装**
-
-```bash
-npm install kiana-dshphone
-```
-
-安装后重启 DSH 桌面版。插件默认监听 `0.0.0.0:8788`。
 
 ## 配对
 
